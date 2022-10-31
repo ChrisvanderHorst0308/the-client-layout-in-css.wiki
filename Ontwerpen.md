@@ -1,0 +1,1 @@
+Ik heb in mijn schrift voor elke layout een schets gemaakt. Vervolgens heb ik de lijnen voor getrokken voor de grid layout. Hier uit kon ik gemakkelijk halen hoeveel rows en comlums er nodig waren voor de layout. Als allerlaatst heb ik overal een geschatte lengte bij gezet in "fr".
