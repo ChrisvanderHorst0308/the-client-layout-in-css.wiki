@@ -1,0 +1,1 @@
+In het hoorcollege werd er uitgelegd welke layouts je allemaal hebt. Zo heb ik d.m.v. mijn aantekeningen grid layout op de opdracht kunnen toepassen.
