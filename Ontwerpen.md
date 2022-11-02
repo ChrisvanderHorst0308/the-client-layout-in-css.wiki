@@ -10,7 +10,6 @@ Ik heb in mijn schrift voor elke layout een schets gemaakt. Vervolgens heb ik de
 ![0](https://user-images.githubusercontent.com/112861116/199025237-c44356a7-5981-422a-a198-0e3c8cce6ac5.jpg)
 
 ## advanced layout
-https://mail.google.com/mail/u/0?ui=2&ik=1da1ff1ea2&attid=0.3&permmsgid=msg-a:r-1672219803837548799&th=18437ebd17fd1be8&view=att&disp=safe&realattid=18437eb9bd24b722ad93
-
-https://mail.google.com/mail/u/0?ui=2&ik=1da1ff1ea2&attid=0.1&permmsgid=msg-a:r-1672219803837548799&th=18437ebd17fd1be8&view=att&disp=safe&realattid=18437eb9bca4ce08df32
-https://mail.google.com/mail/u/0?ui=2&ik=1da1ff1ea2&attid=0.2&permmsgid=msg-a:r-1672219803837548799&th=18437ebd17fd1be8&view=att&disp=safe&realattid=18437eb9bc24d18ebf71
+![0](https://user-images.githubusercontent.com/112861116/199469207-fe812214-e38a-403d-aaca-61c9b6a093e9.jpg)
+![0](https://user-images.githubusercontent.com/112861116/199469237-217707a8-23de-4d70-97fd-80f15a516e99.jpg)
+![0](https://user-images.githubusercontent.com/112861116/199469256-403d61a9-dc5f-4ac7-89b4-86553dc75317.jpg)
